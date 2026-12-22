@@ -1,0 +1,21 @@
+dimension,dimension_value,won_deals,median_days,p75_days,mean_days,share_closed_within_30d,is_low_sample
+overall,All won deals,780,12.5,38.0,35.7,0.7064,False
+channel,organic_search,254,13.0,46.75,40.5,0.689,False
+channel,unknown,181,9.0,24.0,25.7,0.7735,False
+channel,paid_search,175,13.0,48.5,39.8,0.7029,False
+channel,social,66,23.0,64.5,44.7,0.5909,False
+channel,direct_traffic,54,9.5,27.25,26.0,0.7593,False
+channel,referral,24,18.5,35.25,32.5,0.625,False
+channel,email,14,19.5,34.5,39.8,0.7143,False
+channel,display,5,10.0,16.0,11.6,1.0,True
+channel,other,4,9.0,20.25,15.3,0.75,True
+channel,other_publicities,3,35.0,41.5,39.3,0.0,True
+lead_type,online_medium,317,11.0,38.0,36.2,0.7098,False
+lead_type,industry,115,14.0,42.5,33.6,0.6957,False
+lead_type,online_big,114,12.0,32.75,34.3,0.7281,False
+lead_type,offline,96,14.5,36.25,33.3,0.6979,False
+lead_type,online_small,66,11.5,30.75,34.0,0.7424,False
+lead_type,online_beginner,51,12.0,60.0,39.7,0.6275,False
+lead_type,online_top,13,5.0,15.0,13.1,0.9231,False
+lead_type,unknown,5,22.0,72.0,41.0,0.6,True
+lead_type,other,3,260.0,283.0,253.7,0.0,True

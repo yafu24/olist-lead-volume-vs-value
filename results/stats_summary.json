@@ -1,0 +1,15 @@
+{
+  "wilson_all_match": true,
+  "chi_square": {
+    "chi2": 132.14,
+    "dof": 7,
+    "p_value": 2.243081155251773e-25,
+    "channels_tested": 8,
+    "min_expected_count": 15.0
+  },
+  "prob_beats": {
+    "paid_search_vs_social": 1.0,
+    "paid_search_vs_email": 0.978,
+    "paid_search_vs_organic_search": 0.9065
+  }
+}

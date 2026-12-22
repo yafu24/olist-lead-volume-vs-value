@@ -1,0 +1,15 @@
+channel_changed,cpl_multiplier,new_ranking,top_channel,bottom_channel,top_unchanged,bottom_unchanged,paid_search_beats_social
+direct_traffic,0.5,direct_traffic > referral > unknown > email > organic_search > paid_search > social,direct_traffic,social,True,True,True
+direct_traffic,1.5,referral > unknown > email > organic_search > direct_traffic > paid_search > social,referral,social,False,True,True
+referral,0.5,referral > direct_traffic > unknown > email > organic_search > paid_search > social,referral,social,False,True,True
+referral,1.5,direct_traffic > unknown > email > organic_search > referral > paid_search > social,direct_traffic,social,True,True,True
+unknown,0.5,unknown > direct_traffic > referral > email > organic_search > paid_search > social,unknown,social,False,True,True
+unknown,1.5,direct_traffic > referral > email > organic_search > unknown > paid_search > social,direct_traffic,social,True,True,True
+email,0.5,email > direct_traffic > referral > unknown > organic_search > paid_search > social,email,social,False,True,True
+email,1.5,direct_traffic > referral > unknown > organic_search > email > paid_search > social,direct_traffic,social,True,True,True
+organic_search,0.5,organic_search > direct_traffic > referral > unknown > email > paid_search > social,organic_search,social,False,True,True
+organic_search,1.5,direct_traffic > referral > unknown > email > organic_search > paid_search > social,direct_traffic,social,True,True,True
+paid_search,0.5,direct_traffic > referral > unknown > paid_search > email > organic_search > social,direct_traffic,social,True,True,True
+paid_search,1.5,direct_traffic > referral > unknown > email > organic_search > paid_search > social,direct_traffic,social,True,True,True
+social,0.5,direct_traffic > referral > unknown > email > organic_search > paid_search > social,direct_traffic,social,True,True,True
+social,1.5,direct_traffic > referral > unknown > email > organic_search > paid_search > social,direct_traffic,social,True,True,True

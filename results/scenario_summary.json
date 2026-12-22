@@ -1,0 +1,54 @@
+{
+  "sensitivity": {
+    "base_ranking": [
+      "direct_traffic",
+      "referral",
+      "unknown",
+      "email",
+      "organic_search",
+      "paid_search",
+      "social"
+    ],
+    "oat_paid_search_beats_social_all": true,
+    "oat_bottom_unchanged_share": 1.0,
+    "oat_top_unchanged_share": 0.643,
+    "joint_paid_search_beats_social_share": 0.9972,
+    "joint_social_bottom_share": 0.9972,
+    "breakeven_cpl_ratio_paid_vs_social": 4.53,
+    "assumed_cpl_ratio_paid_vs_social": 1.67
+  },
+  "reallocation": {
+    "headline": {
+      "from_channel": "social",
+      "to_channel": "paid_search",
+      "budget_shift_share": 0.2,
+      "marginal_efficiency": 1.0,
+      "budget_moved_per_quarter_brl": 7567.0,
+      "mqls_lost": 126.0,
+      "mqls_gained": 76.0,
+      "delta_activated_sellers": 2.6,
+      "delta_activated_low": 0.6,
+      "delta_activated_high": 4.5,
+      "delta_gmv_90d_brl": 3237.0,
+      "delta_gmv_low": 900.0,
+      "delta_gmv_high": 5553.0,
+      "cost_basis": "ASSUMED CPL - ILLUSTRATIVE"
+    },
+    "headline_diminishing_returns": {
+      "from_channel": "social",
+      "to_channel": "paid_search",
+      "budget_shift_share": 0.2,
+      "marginal_efficiency": 0.5,
+      "budget_moved_per_quarter_brl": 7567.0,
+      "mqls_lost": 126.0,
+      "mqls_gained": 76.0,
+      "delta_activated_sellers": -0.5,
+      "delta_activated_low": -2.1,
+      "delta_activated_high": 1.0,
+      "delta_gmv_90d_brl": 675.0,
+      "delta_gmv_low": -1090.0,
+      "delta_gmv_high": 2152.0,
+      "cost_basis": "ASSUMED CPL - ILLUSTRATIVE"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+channel,assumed_cpl_brl,scalable_with_budget,rationale
+paid_search,100,True,ASSUMED/ILLUSTRATIVE: B2B search clicks + landing-page conversion; buyable per lead
+social,60,True,ASSUMED/ILLUSTRATIVE: paid social lead ads; cheaper clicks than search; buyable per lead
+display,80,True,ASSUMED/ILLUSTRATIVE: programmatic display; buyable per lead
+other_publicities,80,True,ASSUMED/ILLUSTRATIVE: other paid placements; buyable per lead
+email,15,False,ASSUMED/ILLUSTRATIVE: list + tool + staff time; limited by list size
+organic_search,35,False,ASSUMED/ILLUSTRATIVE: SEO content + staff time; does not scale linearly with spend
+direct_traffic,15,False,ASSUMED/ILLUSTRATIVE: brand halo; mostly fixed cost
+referral,40,False,ASSUMED/ILLUSTRATIVE: partner/referral incentives; capacity-limited
+other,40,False,ASSUMED/ILLUSTRATIVE: mixed sources
+unknown,45,False,ASSUMED/ILLUSTRATIVE: blended average; untracked leads cannot be bought

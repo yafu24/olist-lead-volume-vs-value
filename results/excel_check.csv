@@ -1,0 +1,86 @@
+check,excel,sql_or_python,match
+organic_search MQLs,1736.0,1736.0,True
+organic_search won,255.0,255.0,True
+organic_search conversion,0.1469,0.1469,True
+organic_search activation 90d,0.402,0.402,True
+organic_search revenue per MQL (capped),46.5828,46.58,True
+paid_search MQLs,1182.0,1182.0,True
+paid_search won,175.0,175.0,True
+paid_search conversion,0.1481,0.1481,True
+paid_search activation 90d,0.5522,0.5522,True
+paid_search revenue per MQL (capped),67.7126,67.71,True
+social MQLs,1051.0,1051.0,True
+social won,66.0,66.0,True
+social conversion,0.0628,0.0628,True
+social activation 90d,0.449,0.449,True
+social revenue per MQL (capped),14.96,14.96,True
+unknown MQLs,861.0,861.0,True
+unknown won,181.0,181.0,True
+unknown conversion,0.2102,0.2102,True
+unknown activation 90d,0.4012,0.4012,True
+unknown revenue per MQL (capped),65.0961,65.1,True
+direct_traffic MQLs,380.0,380.0,True
+direct_traffic won,54.0,54.0,True
+direct_traffic conversion,0.1421,0.1421,True
+direct_traffic activation 90d,0.4375,0.4375,True
+direct_traffic revenue per MQL (capped),25.6223,25.62,True
+email MQLs,347.0,347.0,True
+email won,14.0,14.0,True
+email conversion,0.0403,0.0403,True
+email activation 90d,0.4167,0.4167,True
+email revenue per MQL (capped),20.2585,20.26,True
+referral MQLs,211.0,211.0,True
+referral won,24.0,24.0,True
+referral conversion,0.1137,0.1137,True
+referral activation 90d,0.4444,0.4444,True
+referral revenue per MQL (capped),67.3778,67.38,True
+other MQLs,114.0,114.0,True
+other won,4.0,4.0,True
+other conversion,0.0351,0.0351,True
+other activation 90d,0.25,0.25,True
+other revenue per MQL (capped),45.563,45.56,True
+display MQLs,75.0,75.0,True
+display won,5.0,5.0,True
+display conversion,0.0667,0.0667,True
+display activation 90d,0.2,0.2,True
+display revenue per MQL (capped),3.64,3.64,True
+other_publicities MQLs,41.0,41.0,True
+other_publicities won,3.0,3.0,True
+other_publicities conversion,0.0732,0.0732,True
+other_publicities activation 90d,0.0,0.0,True
+other_publicities revenue per MQL (capped),0.0,0.0,True
+Total MQLs,5998.0,5998.0,True
+Total conversion,0.1302,0.1302,True
+Avg revenue per MQL,44.8691,44.87,True
+organic_search CAC per won seller,238.2745,238.27,True
+organic_search payback @10%,22.5405,22.54,True
+paid_search CAC per won seller,675.4286,675.43,True
+paid_search payback @10%,44.3049,44.3,True
+social CAC per won seller,955.4545,955.45,True
+social payback @10%,120.3205,120.32,True
+unknown CAC per won seller,214.0608,214.06,True
+unknown payback @10%,20.7386,20.74,True
+direct_traffic CAC per won seller,105.5556,105.56,True
+direct_traffic payback @10%,17.5629,17.56,True
+email CAC per won seller,371.7857,371.79,True
+email payback @10%,22.2129,22.21,True
+referral CAC per won seller,351.6667,351.67,True
+referral payback @10%,17.81,17.81,True
+other CAC per won seller,1140.0,1140.0,True
+other payback @10%,26.3372,26.34,True
+display CAC per won seller,1200.0,1200.0,True
+display payback @10%,659.3407,659.34,True
+other_publicities CAC per won seller,1093.3333,1093.33,True
+cohort 2017-06 won within 90d,0.0,0.0,True
+cohort 2017-07 won within 90d,0.0,0.0,True
+cohort 2017-08 won within 90d,0.0,0.0,True
+cohort 2017-09 won within 90d,0.0,0.0,True
+cohort 2017-10 won within 90d,0.0,0.0,True
+cohort 2017-11 won within 90d,0.018,0.018,True
+cohort 2017-12 won within 90d,0.03,0.03,True
+cohort 2018-01 won within 90d,0.1131,0.1131,True
+cohort 2018-02 won within 90d,0.1245,0.1245,True
+cohort 2018-03 won within 90d,0.1193,0.1193,True
+cohort 2018-04 won within 90d,0.1265,0.1265,True
+cohort 2018-05 won within 90d,0.0837,0.0837,True
+paid_search payback @20% (input changed),22.1524,22.15,True
