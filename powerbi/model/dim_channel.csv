@@ -1,0 +1,11 @@
+channel,channel_label,channel_group,sort_order
+organic_search,Organic search,Owned & earned,1
+paid_search,Paid search,Paid media,2
+social,Social,Social,3
+unknown,Unknown,Unattributed,4
+direct_traffic,Direct traffic,Owned & earned,5
+email,Email,Owned & earned,6
+referral,Referral,Owned & earned,7
+other,Other,Unattributed,8
+display,Display,Paid media,9
+other_publicities,Other publicities,Paid media,10
